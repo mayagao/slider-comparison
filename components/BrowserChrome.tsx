@@ -8,7 +8,7 @@ interface BrowserChromeProps {
 
 export default function BrowserChrome({ children }: BrowserChromeProps) {
   return (
-    <div className="flex flex-col w-[90vw] max-w-[1400px] bg-gray-900 overflow-hidden rounded-lg shadow-2xl" style={{ aspectRatio: '16/9' }}>
+    <div className="flex flex-col w-[90vw] max-w-[1400px] bg-gray-900 overflow-hidden rounded-lg ring-1 ring-black/10 shadow-[0_30px_80px_rgba(0,0,0,0.55)]" style={{ aspectRatio: '16/9' }}>
       {/* Navigation Bar */}
       <div className="flex items-center gap-2 px-4 py-2 bg-gray-100 border-b border-gray-300">
         {/* Navigation Icons */}
